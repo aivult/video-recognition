@@ -1,0 +1,18 @@
+# Outputs and caches
+out/
+**/.mplcache/
+**/__pycache__/
+**/.ipynb_checkpoints/
+
+# Large media
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Parquet and arrow caches
+*.parquet
+*.arrow
+
+# OS files
+.DS_Store
