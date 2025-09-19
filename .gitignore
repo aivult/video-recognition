@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+.venv*/
+.mplcache/
+.ipynb_checkpoints/
+
+# Outputs
+out/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Datasets
+*.mp4
+*.avi
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+*.csv.zip
+
+# OS
+.DS_Store
